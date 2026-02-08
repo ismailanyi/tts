@@ -1,0 +1,216 @@
+1
+00:00:00,000 --> 00:00:07,000
+Grace Muriithi: Security must be continuous. There should be no instance where a system is unable to secure its data.
+
+2
+00:00:07,000 --> 00:00:15,000
+Grace Muriithi: Moving to the next slide, we talk about the business importance of cybersecurity. The first point is online processes.
+
+3
+00:00:15,000 --> 00:00:23,000
+Grace Muriithi: Most revenue-generating processes are now online, increasing the need to handle data securely as more personal data moves to online platforms.
+
+4
+00:00:23,000 --> 00:00:31,000
+Grace Muriithi: Next is organized crime. Cybercrimes are becoming increasingly organized, monetized, and scalable.
+
+5
+00:00:31,000 --> 00:00:39,000
+Grace Muriithi: Unlike a few years ago, cyber threats are increasing because people are doing it for money, necessitating better security in business.
+
+6
+00:00:39,000 --> 00:00:46,000
+Grace Muriithi: Then we have trust and reputation. Customer trust can be lost much faster than it can be built.
+
+7
+00:00:46,000 --> 00:00:54,000
+Grace Muriithi: For example, if a company that handles personal data is attacked, the clients will lose trust in that company’s ability to protect them.
+
+8
+00:00:54,000 --> 00:01:03,000
+Grace Muriithi: Finally, governance issues. Cyber risk is now a board-level issue calling for accountability and specific policies to govern these systems.
+
+9
+00:01:03,000 --> 00:01:12,000
+Grace Muriithi: To protect information systems, we use the CIA Triad, which are the core principles of security: Confidentiality, Integrity, and Availability.
+
+10
+00:01:12,000 --> 00:01:21,000
+Ruto Yano: Nicole, please try to be a bit louder as you explain those.
+Nicole Gesare: Okay, I will.
+
+11
+00:01:21,000 --> 00:01:30,000
+Nicole Gesare: Confidentiality helps us protect sensitive data from unauthorized access. This is enabled through Multi-Factor Authentication (MFA), encryption, and role-based access.
+
+12
+00:01:30,000 --> 00:01:38,000
+Nicole Gesare: Integrity ensures that data remains accurate and unaltered. Availability ensures that systems and data are accessible at all times by authorized users.
+
+13
+00:01:38,000 --> 00:01:46,000
+Renish Amondi: I’ll take over. We must defend security assets, which include sensitive data like Personally Identifiable Information (PII) and Personal Health Information (PHI).
+
+14
+00:01:46,000 --> 00:01:54,000
+Renish Amondi: We also protect payment data, credentials, and intellectual property like source code, algorithms, and proprietary research.
+
+15
+00:01:54,000 --> 00:02:03,000
+Renish Amondi: Infrastructure such as cloud environments, endpoints, APIs, and the Internet of Things (IoT) are also vital assets for maintaining business trust.
+
+16
+00:02:03,000 --> 00:02:11,000
+Renish Amondi: Looking at the modern threat landscape, we face cybercriminal enterprises involving ransomware, phishing, and credential stuffing.
+
+17
+00:02:11,000 --> 00:02:19,000
+Renish Amondi: There are also nation-state threats, which include espionage, intellectual property theft, and infrastructure disruption.
+
+18
+00:02:19,000 --> 00:02:27,000
+Renish Amondi: We also have hacktivism and insider risks. However, the human factor remains the weakest link due to social engineering.
+
+19
+00:02:27,000 --> 00:02:35,000
+Renish Amondi: Social engineering is psychological manipulation used to trick people into revealing data or installing malware.
+
+20
+00:02:35,000 --> 00:02:44,000
+Ruto Yano: Renish, you know your content well, but you have summarized it too much on the slides. Please substantiate these points in your final submission so others can read them.
+
+21
+00:02:44,000 --> 00:02:51,000
+Ruto Yano: Who is following Renish? Someone mentioned a student named Laura. Is she part of this group?
+
+22
+00:02:51,000 --> 00:02:58,000
+Grace Muriithi: Laura is having technical difficulties and hasn't managed to join the meeting yet.
+
+23
+00:02:58,000 --> 00:03:08,000
+Ruto Yano: As IT and Computer Science students, "technical difficulties" is a vague excuse. We are talking about cybersecurity; we should speak more precisely.
+
+24
+00:03:08,000 --> 00:03:17,000
+Ruto Yano: If a device fails, say that. Don't just use "technical issues" as a blanket statement. It sounds unprofessional in our field. Let's move on.
+
+25
+00:03:17,000 --> 00:03:26,000
+Daisy Kendi: I’ll continue. Cybersecurity fails due to financial losses from ransomware, remediation costs, and regulatory fines.
+
+26
+00:03:26,000 --> 00:03:35,000
+Daisy Kendi: It also leads to regulatory exposure, lawsuits, and operational disruptions like supply chain delays and service outages.
+
+27
+00:03:35,000 --> 00:03:44,000
+Daisy Kendi: Most importantly, there is a safety impact. Healthcare, utilities, and transportation systems are at risk, and human life depends on these systems functioning.
+
+28
+00:03:44,000 --> 00:03:52,000
+Daisy Kendi: A "Defense in Depth" approach is essential. This means overlapping controls like preventive, detective, and corrective controls.
+
+29
+00:03:52,000 --> 00:04:02,000
+Ruto Yano: When you write your full report, please give examples of these. For instance, what are some specific preventive controls?
+
+30
+00:04:02,000 --> 00:04:10,000
+Wamuyu Wachira: I’ll take that. Preventive controls include identity security like MFA and biometrics (fingerprints or scanners).
+
+31
+00:04:10,000 --> 00:04:18,000
+Wamuyu Wachira: We also use the Principle of Least Privilege, giving users only the bare minimum access they need, and Zero Trust, which means "never trust, always verify."
+
+32
+00:04:18,000 --> 00:04:27,000
+Wamuyu Wachira: We also use firewalls, antivirus software, and endpoint detection. Security awareness training is also key to empowering users.
+
+33
+00:04:27,000 --> 00:04:35,000
+Wamuyu Wachira: Mitigation and recovery controls are used once an incident occurs to contain the threat and recover data through incident response plans.
+
+34
+00:04:35,000 --> 00:04:44,000
+Ishmael: I will cover governance and policy controls. First is the Acceptable Use Policy (AUP), which defines how systems should be used to prevent misuse.
+
+35
+00:04:44,000 --> 00:04:52,000
+Ishmael: Then there is the Access Control Policy for granting and removing access, and the Incident Response Policy, which tells you exactly who to call during a breach.
+
+36
+00:04:52,000 --> 00:05:00,000
+Ishmael: We also have Data Classification to prioritize resources and the Bring Your Own Device (BYOD) policy to manage personal devices and remote work securely via VPNs.
+
+37
+00:05:00,000 --> 00:05:09,000
+Ishmael: Operational challenges include workforce shortages—there are more threats than qualified professionals—and "alert overload," where it's hard to distinguish real threats from noise.
+
+38
+00:05:09,000 --> 00:05:18,000
+Ishmael: Another challenge is "Shadow IT" and unapproved AI use. If employees use public AI for coding, company secrets can become part of the AI's public knowledge base.
+
+39
+00:05:18,000 --> 00:05:27,000
+Brayan Mwangi: Finally, emerging trends. Cybercriminals now use AI for automated phishing and deepfakes to make attacks more convincing.
+
+40
+00:05:27,000 --> 00:05:35,000
+Brayan Mwangi: On the defense side, AI helps us detect unusual behavior and respond automatically by blocking suspicious logins.
+
+41
+00:05:35,000 --> 00:05:43,000
+Brayan Mwangi: We are also seeing Quantum Risk awareness, where companies are testing post-quantum encryption to stay secure against future quantum computers.
+
+42
+00:05:43,000 --> 00:05:51,000
+Ruto Yano: Well done. You clearly internalized the content. I want you to add a small section for next week specifically on how AI is used for both attacks and defense.
+
+43
+00:05:51,000 --> 00:06:00,000
+Ruto Yano: Now, let's have Group 2. They are presenting on Cloud Computing. Harriet, Owen, are you ready?
+
+44
+00:06:00,000 --> 00:06:09,000
+Harriet Mumbua: Yes. Cloud computing is the on-demand delivery of resources like storage, servers, and software over the internet.
+
+45
+00:06:09,000 --> 00:06:17,000
+Harriet Mumbua: In traditional computing, data was stored locally. In the cloud, you rent access on a "pay-as-you-go" basis without maintaining expensive hardware.
+
+46
+00:06:17,000 --> 00:06:26,000
+Harriet Mumbua: It relies on virtualization, which allows one physical machine to act as multiple virtual ones, and high-speed networking for seamless communication.
+
+47
+00:06:26,000 --> 00:06:35,000
+Owen Wanjama: There are three main models: IaaS (Infrastructure as a Service), PaaS (Platform as a Service), and SaaS (Software as a Service).
+
+48
+00:06:35,000 --> 00:06:44,000
+Owen Wanjama: In IaaS (like Amazon EC2), you manage the OS and apps. In PaaS (like Google App Engine), you manage just the apps. In SaaS (like Gmail or Microsoft 365), the provider manages everything.
+
+49
+00:06:44,000 --> 00:06:53,000
+Owen Wanjama: Cloud benefits include scalability, automatic updates, and improved collaboration, allowing teams to work on the same files in real-time from anywhere.
+
+50
+00:06:53,000 --> 00:07:02,000
+Ruto Yano: Great job, Group 2. For you computer science students, this is where the jobs are—Google, Amazon, Microsoft. You'll be managing these infrastructures.
+
+51
+00:07:02,000 --> 00:07:10,000
+Brian: Sir, I have a question. Will the exam be set from your notes or from these group presentations?
+
+52
+00:07:10,000 --> 00:07:18,000
+Ruto Yano: Brian, don't just study for exams; study for knowledge. But to answer you, everything we discuss—my notes and these presentations—is examinable.
+
+53
+00:07:18,000 --> 00:07:27,000
+Reagan Machuki: We still have four groups that don't have topics yet. Can we assign those?
+
+54
+00:07:27,000 --> 00:07:35,000
+Ruto Yano: Yes, Reagan. We will chat on WhatsApp and I will provide the remaining topics so everyone can present. We'll stop here for today. See you next week.
